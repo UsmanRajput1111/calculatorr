@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Simple Calculator</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="main-container">
+    
+    
+    <div class="calculator">
+      <h2>Simple Calculator</h2>
+
+      <input type="text" id="display" readonly><br><br>
+
+      <div>
+        <button onclick="press('7')">7</button>
+        <button onclick="press('8')">8</button>
+        <button onclick="press('9')">9</button>
+        <button onclick="setOperator('*')">*</button>
+      </div>
+
+      <div>
+        <button onclick="press('4')">4</button>
+        <button onclick="press('5')">5</button>
+        <button onclick="press('6')">6</button>
+        <button onclick="setOperator('-')">-</button>
+      </div>
+
+      <div>
+        <button onclick="press('1')">1</button>
+        <button onclick="press('2')">2</button>
+        <button onclick="press('3')">3</button>
+        <button onclick="setOperator('+')">+</button>
+      </div>
+      
+      <div>
+        <button onclick="press('0')">0</button>
+        <button onclick="press('x')">x</button>
+        <button onclick="press('y')">y</button>
+        <button onclick="setOperator('/')">/</button>
+      </div>
+
+      <div>
+        <button onclick="setOperator('√')">√</button>
+        <button onclick="press('.')">.</button>
+        <button onclick="clearField()">C</button>
+        <button onclick="calculate()">=</button>
+      </div>
+
+      <h3>Result: <span id="result">0</span></h3>
+    </div>
+
+    
+    <div class="xy-inputs">
+      <h3>Variable Inputs</h3>
+      <label>X:</label>
+      <input type="text" id="xValue" placeholder="Enter x value"><br><br>
+      <label>Y:</label>
+      <input type="text" id="yValue" placeholder="Enter y value"><br><br>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
